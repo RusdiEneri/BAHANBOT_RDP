@@ -5,7 +5,7 @@ Mendukung **Node.js, Python, Go, Rust, Java, PHP**, dan banyak lagi!
 
 ## 📊 Statistik Repository
 
-- 🕒 **Terakhir Diupdate:** 2026-12-08 09:55:20 UTC
+- 🕒 **Terakhir Diupdate:** 2026-12-08 21:46:12 UTC
 
 - 📦 **Jumlah Software Dilacak:** 14
 
@@ -26,7 +26,7 @@ Mendukung **Node.js, Python, Go, Rust, Java, PHP**, dan banyak lagi!
 |---|---|
 | NodeJS | [Download](https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi) |
 | Python | [Download](https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe) |
-| Go | [Download](https://go.dev/dl/go1.27.4.windows-amd64.msi) |
+| Go | [Download](https://go.dev/dl/go1.27.5.windows-amd64.msi) |
 | Git | [Download](https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe) |
 | FFmpeg | [Download](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl-shared.zip) |
 | ImageMagick | [Download](https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-37/ImageMagick-7.1.2-37-Q16-HDRI-x64-dll.exe) |
