@@ -1,5 +1,5 @@
 {
-    "NodeJS": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
+    "NodeJS": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
     "Python": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe",
     "Go": "https://go.dev/dl/go1.27.5.windows-amd64.msi",
     "Git": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
