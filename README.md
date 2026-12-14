@@ -5,7 +5,7 @@ Mendukung **Node.js, Python, Go, Rust, Java, PHP**, dan banyak lagi!
 
 ## 📊 Statistik Repository
 
-- 🕒 **Terakhir Diupdate:** 2026-12-13 20:57:04 UTC
+- 🕒 **Terakhir Diupdate:** 2026-12-14 09:25:08 UTC
 
 - 📦 **Jumlah Software Dilacak:** 14
 
@@ -32,7 +32,7 @@ Mendukung **Node.js, Python, Go, Rust, Java, PHP**, dan banyak lagi!
 | ImageMagick | [Download](https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x64-dll.exe) |
 | VSCode | [Download](https://update.code.visualstudio.com/latest/win32-x64-user/stable) |
 | DockerDesktop | [Download](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe) |
-| WinRAR | [Download](https://www.rarlab.com/rar/winrar-x64-723.exe) |
+| WinRAR | [Download](https://www.rarlab.com/rar/winrar-x64-730.exe) |
 | Chocolatey | [Download](https://community.chocolatey.org/install.ps1) |
 | Postman | [Download](https://dl.pstmn.io/download/latest/win64) |
 | 7Zip | [Download](https://www.7-zip.orghttps://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe) |
